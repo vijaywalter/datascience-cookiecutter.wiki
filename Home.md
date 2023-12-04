@@ -1,3 +1,4 @@
+```python```
 # First, ensure that AutoGluon, MLflow, Optuna, and yfinance are installed in your environment.
 # You can install them using pip (uncomment and run the following lines if necessary):
 # !pip install autogluon
@@ -68,5 +69,4 @@ with mlflow.start_run():
 
 # The model is now trained and the experiments are logged with MLflow. You can view the MLflow UI to see the experiment results.
 # Note: This is a basic example. Depending on your data and requirements, you might need to perform more complex preprocessing, feature engineering, and model evaluation steps.
-
 
